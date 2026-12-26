@@ -1,0 +1,110 @@
+[
+ {
+  "engine": "BM25",
+  "question": "I need a body for my Tata.",
+  "clarified": "I need a body for my Tata. An LPT 1109.",
+  "rank before": 2,
+  "top before": "Lorry Bodies for Tata Vehicles. Does USRI build lorry bodies for Tata vehicles? Yes. USRI has built aluminium lorry bodies for Tata commercial vehicles since 19",
+  "rank after": 1,
+  "top after": "Lorry Bodies for Tata Vehicles. Matching USE-Series Body Sizes to Tata's Classic LPT Range. Tata's well-known LPT range, trucks like the LPT 709, 1109, 1613, 16"
+ },
+ {
+  "engine": "ColBERT",
+  "question": "I need a body for my Tata.",
+  "clarified": "I need a body for my Tata. An LPT 1109.",
+  "rank before": 3,
+  "top before": "Lorry Bodies for Tata Vehicles. Bodies for Tata's Newer and Wider Range. USRI's body-building capability isn't limited to the classic LPT chassis. Tata's newer ",
+  "rank after": 1,
+  "top after": "Lorry Bodies for Tata Vehicles. Matching USE-Series Body Sizes to Tata's Classic LPT Range. Tata's well-known LPT range, trucks like the LPT 709, 1109, 1613, 16"
+ },
+ {
+  "engine": "BM25",
+  "question": "How much can your lorry body hold?",
+  "clarified": "How much can your lorry body hold? The USE 2515.",
+  "rank before": 137,
+  "top before": "Lorry Bodies for Logistics & Distribution Fleets. What Logistics Fleets Need From a Lorry Body. Logistics and distribution operators in Sri Lanka run vehicles a",
+  "rank after": 5,
+  "top after": "USE 2515: 23 Feet Lorry Body. What is the USE 2515 lorry body used for? The USE 2515 suits large-scale bulk transport, industrial goods movement, and long-haul "
+ },
+ {
+  "engine": "ColBERT",
+  "question": "How much can your lorry body hold?",
+  "clarified": "How much can your lorry body hold? The USE 2515.",
+  "rank before": 17,
+  "top before": "USE 1615: 20.5 Feet Lorry Body. What is the capacity of the USE 1615? The USE 1615 has a capacity of 1230 cubic feet (approximately 34.83 cubic meters).",
+  "rank after": 3,
+  "top after": "USE 2515: 23 Feet Lorry Body. Can the USE 2515 be built in different materials? Yes. The USE 2515 size is available across USRI's full product range, including "
+ },
+ {
+  "engine": "BM25",
+  "question": "Can you repair my lorry?",
+  "clarified": "Can you repair my lorry? It was in an accident.",
+  "rank before": 1,
+  "top before": "Accident Repairs for Lorry & Truck Bodies. Can USRI repair a lorry body damaged in an accident? Yes. USRI provides full accident repair services for lorry and t",
+  "rank after": 1,
+  "top after": "Accident Repairs for Lorry & Truck Bodies. Can USRI repair a lorry body damaged in an accident? Yes. USRI provides full accident repair services for lorry and t"
+ },
+ {
+  "engine": "ColBERT",
+  "question": "Can you repair my lorry?",
+  "clarified": "Can you repair my lorry? It was in an accident.",
+  "rank before": 1,
+  "top before": "Frequently Asked Questions. Can USRI repair a lorry body damaged in an accident? Yes. USRI provides full accident repair services, including structural repair, ",
+  "rank after": 1,
+  "top after": "Accident Repairs for Lorry & Truck Bodies. Can USRI repair a lorry body damaged in an accident? Yes. USRI provides full accident repair services for lorry and t"
+ },
+ {
+  "engine": "BM25",
+  "question": "Is there a warranty?",
+  "clarified": "Is there a warranty? On refurbishing work.",
+  "rank before": 4,
+  "top before": "Advertising Bodies. Is there a warranty on advertising bodies? Yes, USRI provides warranty coverage on qualifying builds, in line with its standard warranty ter",
+  "rank after": 1,
+  "top after": "Frequently Asked Questions. Is there a warranty on repair or refurbishing work? Yes, USRI provides warranty coverage on qualifying repair and refurbishing work,"
+ },
+ {
+  "engine": "ColBERT",
+  "question": "Is there a warranty?",
+  "clarified": "Is there a warranty? On refurbishing work.",
+  "rank before": 1,
+  "top before": "Frequently Asked Questions. Is there a warranty on repair or refurbishing work? Yes, USRI provides warranty coverage on qualifying repair and refurbishing work,",
+  "rank after": 1,
+  "top after": "Frequently Asked Questions. Is there a warranty on repair or refurbishing work? Yes, USRI provides warranty coverage on qualifying repair and refurbishing work,"
+ },
+ {
+  "engine": "BM25",
+  "question": "How long does it take?",
+  "clarified": "How long does it take? A reply to my quote request.",
+  "rank before": 2,
+  "top before": "Lorry Body Refurbishing. How long does lorry body refurbishing take? Timelines depend on the extent of the work needed. Contact USRI with details of your vehicl",
+  "rank after": 1,
+  "top after": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+ },
+ {
+  "engine": "ColBERT",
+  "question": "How long does it take?",
+  "clarified": "How long does it take? A reply to my quote request.",
+  "rank before": 1,
+  "top before": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans",
+  "rank after": 1,
+  "top after": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+ },
+ {
+  "engine": "BM25",
+  "question": "I want a truck body for food.",
+  "clarified": "I want a truck body for food. Cook in it.",
+  "rank before": 6,
+  "top before": "Lorry Bodies for FMCG & Food Distribution Fleets. Overview. USRI has built truck bodies for Sri Lanka's food and beverage distributors for decades, bodies desig",
+  "rank after": 1,
+  "top after": "Mobile Kitchen Bodies. What a Mobile Kitchen Build Typically Includes. Cooking and prep equipment fitout, space for stoves, grills, and prep counters suited to "
+ },
+ {
+  "engine": "ColBERT",
+  "question": "I want a truck body for food.",
+  "clarified": "I want a truck body for food. Cook in it.",
+  "rank before": 3,
+  "top before": "Lorry Bodies for FMCG & Food Distribution Fleets. What Does an FMCG Distribution Truck Body Need to Handle? FMCG and food distribution operations in Sri Lanka m",
+  "rank after": 1,
+  "top after": "Mobile Kitchen Bodies. Overview. Fully equipped mobile kitchen truck builds, custom-fabricated for food service and catering businesses."
+ }
+]

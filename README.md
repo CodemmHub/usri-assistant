@@ -26,6 +26,7 @@ Online:   question
 | `search.py` | BM25 and ColBERT search |
 | `assistant.py` | Rewrites follow-up questions and writes answers |
 | `evaluate.py` | Runs the 20 test questions and saves `results/results.json` |
+| `clarify_test.py` | Tests whether a clarifying question helps the search |
 | `app.py` | Web app: search comparison, follow-ups, RAG answers, results and chat |
 | `ask.py` | Chat in the terminal |
 | `data/questions.json` | Test questions, with the evidence a correct passage must contain |
@@ -38,6 +39,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py   # the web app
 python evaluate.py     # the test
+python clarify_test.py # the clarifying question test
 python ask.py          # chat in the terminal
 ```
 
@@ -59,6 +61,13 @@ The questions and the evidence for each one were fixed before any search was run
 | | ColBERT | 6 | 8 | 0.875 |
 | Follow-ups, rewritten by hand (8) | BM25 | 8 | 8 | 1.000 |
 | | ColBERT | 7 | 8 | 0.938 |
+
+**Clarifying questions.** Six unclear questions were searched as typed, then again with the customer's reply added. The exchanges in `data/clarify.json` were written by hand and fixed before the test.
+
+| Search | Right passage first, before | After | In top 3, before | After |
+|---|---|---|---|---|
+| BM25 | 1 of 6 | 5 of 6 | 3 of 6 | 5 of 6 |
+| ColBERT | 3 of 6 | 5 of 6 | 5 of 6 | 6 of 6 |
 
 BM25 took 0.2 ms per question and ColBERT 40 ms, on a MacBook Air M1 with 8 GB of memory.
 

@@ -1,0 +1,8 @@
+[
+ {"question": "I need a body for my Tata.", "clarifying_question": "Which Tata model is it?", "reply": "An LPT 1109.", "evidence": ["LPT 1109", "USE 1109"]},
+ {"question": "How much can your lorry body hold?", "clarifying_question": "Which model do you mean?", "reply": "The USE 2515.", "evidence": ["USE 2515", "1380"]},
+ {"question": "Can you repair my lorry?", "clarifying_question": "What happened to it?", "reply": "It was in an accident.", "evidence": ["accident repair|repair an accident|damaged in an accident"]},
+ {"question": "Is there a warranty?", "clarifying_question": "On a new body or on other work?", "reply": "On refurbishing work.", "evidence": ["warranty", "refurbish"]},
+ {"question": "How long does it take?", "clarifying_question": "What would you like to know the time for?", "reply": "A reply to my quote request.", "evidence": ["24 hours"]},
+ {"question": "I want a truck body for food.", "clarifying_question": "Will you deliver the food or cook in the truck?", "reply": "Cook in it.", "evidence": ["mobile kitchen"]}
+]
