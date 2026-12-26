@@ -1,0 +1,10 @@
+torch
+transformers>=4.56
+safetensors
+sentencepiece
+protobuf
+huggingface_hub
+rank-bm25
+snowballstemmer
+numpy
+streamlit>=1.50

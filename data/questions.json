@@ -1,0 +1,180 @@
+[
+ {
+  "type": "everyday words",
+  "question": "Can you fix my truck after a crash?",
+  "evidence": [
+   "accident repair|repair an accident|damaged in an accident"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "I want to sell food from a truck, can you make one?",
+  "evidence": [
+   "mobile kitchen"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "Are you open at the weekend?",
+  "evidence": [
+   "Saturday, 8:00"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "Do I have to pay the full amount before you start?",
+  "evidence": [
+   "advance payment"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "Will the salty sea air eat away the metal?",
+  "evidence": [
+   "coastal|salt"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "Can you sort out the government papers for my changed lorry?",
+  "evidence": [
+   "registration (and|&) certification|certification and registration|Motor Traffic"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "What keeps my goods dry in the monsoon?",
+  "evidence": [
+   "canopy",
+   "weather|rain"
+  ]
+ },
+ {
+  "type": "everyday words",
+  "question": "Should I fix up my old one or buy another?",
+  "evidence": [
+   "refurbish",
+   "frame"
+  ]
+ },
+ {
+  "type": "exact terms",
+  "question": "What is the capacity of the USE 1109?",
+  "evidence": [
+   "1064"
+  ]
+ },
+ {
+  "type": "exact terms",
+  "question": "How long is the USE 2515?",
+  "evidence": [
+   "USE 2515",
+   "23 ft"
+  ]
+ },
+ {
+  "type": "exact terms",
+  "question": "Which Tata chassis suits the USE 1109?",
+  "evidence": [
+   "LPT 1109"
+  ]
+ },
+ {
+  "type": "exact terms",
+  "question": "What is cab-to-axle distance?",
+  "evidence": [
+   "back of the cab"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "How long is the USE 709 lorry body?"
+  ],
+  "question": "And how much can it hold?",
+  "full_question": "What is the capacity of the USE 709 lorry body?",
+  "evidence": [
+   "808½"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Do you build fuel bowsers?"
+  ],
+  "question": "What is the biggest one you have made?",
+  "full_question": "What is the biggest fuel bowser you have made?",
+  "evidence": [
+   "13,000L"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Do you refurbish old lorry bodies?"
+  ],
+  "question": "Is there a warranty on that?",
+  "full_question": "Is there a warranty on refurbished lorry bodies?",
+  "evidence": [
+   "warranty",
+   "refurbish"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "What is a container body?"
+  ],
+  "question": "How is it different from a canopy one?",
+  "full_question": "How is a container body different from a canopy body?",
+  "evidence": [
+   "container body",
+   "canopy body"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Can I request a quote online?"
+  ],
+  "question": "How long until you reply?",
+  "full_question": "How long until you reply to a quote request?",
+  "evidence": [
+   "24 hours"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Is an aluminium lorry body a good choice?"
+  ],
+  "question": "Does it rust?",
+  "full_question": "Does an aluminium lorry body rust?",
+  "evidence": [
+   "aluminium",
+   "corrosion-resistant|corrosion resist|oxide|resistant to corrosion|resists corrosion"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Where is your workshop?"
+  ],
+  "question": "Do you serve people far from there?",
+  "full_question": "Do you serve customers far from your workshop?",
+  "evidence": [
+   "island-wide"
+  ]
+ },
+ {
+  "type": "follow-up",
+  "history": [
+   "Do you buy used lorries?"
+  ],
+  "question": "Can I swap mine for another one?",
+  "full_question": "Can I exchange my used lorry for another one?",
+  "evidence": [
+   "exchange"
+  ]
+ }
+]

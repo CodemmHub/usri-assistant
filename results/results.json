@@ -1,0 +1,750 @@
+{
+ "summary": [
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "questions": 8,
+   "right passage first": 2,
+   "right passage in top 3": 3,
+   "MRR@10": 0.351
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "questions": 8,
+   "right passage first": 4,
+   "right passage in top 3": 4,
+   "MRR@10": 0.584
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "BM25",
+   "questions": 4,
+   "right passage first": 3,
+   "right passage in top 3": 3,
+   "MRR@10": 0.781
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "questions": 4,
+   "right passage first": 3,
+   "right passage in top 3": 4,
+   "MRR@10": 0.833
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "questions": 8,
+   "right passage first": 2,
+   "right passage in top 3": 3,
+   "MRR@10": 0.369
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "questions": 8,
+   "right passage first": 6,
+   "right passage in top 3": 6,
+   "MRR@10": 0.775
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "questions": 8,
+   "right passage first": 4,
+   "right passage in top 3": 6,
+   "MRR@10": 0.65
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "questions": 8,
+   "right passage first": 6,
+   "right passage in top 3": 8,
+   "MRR@10": 0.875
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "questions": 8,
+   "right passage first": 8,
+   "right passage in top 3": 8,
+   "MRR@10": 1.0
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "questions": 8,
+   "right passage first": 7,
+   "right passage in top 3": 8,
+   "MRR@10": 0.938
+  }
+ ],
+ "ms per question": {
+  "BM25": 0.2,
+  "ColBERT": 40.2
+ },
+ "answers": [
+  {
+   "question": "What is the capacity of the USE 1109?",
+   "passages": [
+    "USE 1109: 19 Feet Lorry Body. What is the capacity of the USE 1109? The USE 1109 has a capacity of 1064 cubic feet (approximately 30.13 cubic meters).",
+    "USE 1109: 19 Feet Lorry Body. What is the USE 1109 lorry body used for? The USE 1109 is a 19 ft large-capacity model suited to bulk and industrial transport operations needing more cargo volume than mid-size models.",
+    "USE 1109: 19 Feet Lorry Body. How does the USE 1109 compare to the USE 1613? The USE 1109 is slightly longer than the USE 1613 (19 ft vs 18 ft), offering marginally more cargo capacity for businesses that need it."
+   ],
+   "without RAG": {
+    "answer": "The USE 1109, also known as the USRI Lorry Body, has a capacity of approximately 25 tons for standard-sized lorries and up to 36 tons for larger vehicles. This makes it suitable for transporting heavy goods efficiently across various regions in Sri Lanka.",
+    "tokens read": 48,
+    "seconds": 10.8
+   },
+   "with RAG": {
+    "answer": "The USE 1109 has a capacity of approximately 30.13 cubic meters (1064 cubic feet).",
+    "tokens read": 281,
+    "seconds": 2.7
+   }
+  },
+  {
+   "question": "Are you open at the weekend?",
+   "passages": [
+    "Contact USRI Lorry Body. What are USRI's business hours? USRI is open Monday to Friday, 8:00 AM to 5:00 PM, and on Saturday, 8:00 AM to 2:00 PM. USRI is closed on Sundays.",
+    "Request a Quote. What Happens Next. Once you submit your request, USRI will review your requirements and respond within 24 hours. Requests submitted on weekends or public holidays will be responded to on the next business day.",
+    "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are answered on the next business day."
+   ],
+   "without RAG": {
+    "answer": "Yes, we are open on weekends as well. Please let us know if there's anything specific you need assistance with during your visit.",
+    "tokens read": 42,
+    "seconds": 2.5
+   },
+   "with RAG": {
+    "answer": "Yes, USRI Lorry Body is open on Saturdays from 8:00 AM to 2:00 PM.",
+    "tokens read": 230,
+    "seconds": 2.0
+   }
+  },
+  {
+   "question": "Do I have to pay the full amount before you start?",
+   "passages": [
+    "Buy, Sell & Exchange Lorries. Intro. Not every transition involves building something new. USRI supports clients through the process of buying, selling, and exchanging full or half body lorries, a practical option for businesses looking to change their fleet without starting from scratch. Full body and half body lorries are common, actively traded vehicle types in the Sri Lankan commercial vehicle market, and USRI's decades of experience in the industry mean clients get an informed, trustworthy party to work with.",
+    "Frequently Asked Questions. How long does it typically take to build a lorry body? Every project has its own timeframe, since no two builds are exactly alike. Before starting, USRI provides an estimated timeframe based on the specific work involved. USRI understands that a lorry sitting idle costs a business money, so if a client needs the vehicle back sooner, USRI can advise on what can be prioritized versus what can be addressed separately, the goal is always a finished body that won't need to come back to the workshop again soon after.",
+    "Request a Quote. Do I need to know the exact size or model before requesting a quote? No. If you're not sure which size or product type suits your needs, select \"Not sure, need advice\" and USRI will help you decide based on your cargo and chassis."
+   ],
+   "without RAG": {
+    "answer": "Yes, typically a deposit is required upfront when ordering or booking services with us. This ensures we can proceed with your order without financial risk until it's confirmed and ready for delivery.",
+    "tokens read": 47,
+    "seconds": 3.1
+   },
+   "with RAG": {
+    "answer": "No. If you're not sure which size or product type suits your needs, select \"Not sure, need advice\" and USRI will help you decide based on your cargo and chassis.",
+    "tokens read": 352,
+    "seconds": 2.8
+   }
+  },
+  {
+   "question": "How much does a 19 ft aluminium lorry body cost?",
+   "passages": [
+    "USE 1109: 19 Feet Lorry Body. Available Product Types. The USE 1109 size is available across USRI's full product range, including: Aluminium Lorry Bodies; Steel Half Bodies; Canopy Bodies; Container Bodies.",
+    "USE 1109: 19 Feet Lorry Body. Specifications. Length: Imperial 19 ft, Metric 5.79 m. Width: Imperial 8 ft, Metric 2.44 m. Height: Imperial 7 ft, Metric 2.13 m. Capacity: Imperial 1064 ft³, Metric 30.13 m³. Custom dimensions near this size are available on request.",
+    "USE 1109: 19 Feet Lorry Body. Overview. A large-capacity model with additional length over the USE 1613, suited to businesses needing extra cargo volume."
+   ],
+   "without RAG": {
+    "answer": "The cost of a 19-foot aluminum lorry body can vary significantly depending on several factors such as material quality, design complexity, and customization options. Generally, it ranges from around $50,000 to over $200,000 for a fully customized model. It's important to consult with a professional like USRI Lorry Body to get an accurate quote based on your specific requirements.",
+    "tokens read": 49,
+    "seconds": 5.0
+   },
+   "with RAG": {
+    "answer": "I do not know how much a 19 ft aluminium lorry body costs as it depends on various factors such as location, market conditions, and specific features. I recommend contacting USRI Lorry Body for an accurate quote.",
+    "tokens read": 279,
+    "seconds": 3.1
+   }
+  }
+ ],
+ "ranks": [
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Can you fix my truck after a crash?",
+   "rank": 2,
+   "top passage": "Tinkering & Painting for Lorry and Bus Bodies. Can USRI fix dents and repaint a truck body in one service? Yes. USRI handles both structural correction (tinkeri"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Can you fix my truck after a crash?",
+   "rank": 1,
+   "top passage": "Accident Repairs for Lorry & Truck Bodies. Does USRI repair both the structure and the paint finish after an accident? Yes. USRI's accident repair service cover"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "I want to sell food from a truck, can you make one?",
+   "rank": 9,
+   "top passage": "Lorry Bodies for FMCG & Food Distribution Fleets. What Does an FMCG Distribution Truck Body Need to Handle? FMCG and food distribution operations in Sri Lanka m"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "I want to sell food from a truck, can you make one?",
+   "rank": 4,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Are you open at the weekend?",
+   "rank": 5,
+   "top passage": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Are you open at the weekend?",
+   "rank": 1,
+   "top passage": "Contact USRI Lorry Body. What are USRI's business hours? USRI is open Monday to Friday, 8:00 AM to 5:00 PM, and on Saturday, 8:00 AM to 2:00 PM. USRI is closed "
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Do I have to pay the full amount before you start?",
+   "rank": 168,
+   "top passage": "Accident Repairs for Lorry & Truck Bodies. How long does accident repair take for a lorry body? Timelines depend on the extent of the damage. USRI provides an e"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Do I have to pay the full amount before you start?",
+   "rank": 6,
+   "top passage": "Buy, Sell & Exchange Lorries. Intro. Not every transition involves building something new. USRI supports clients through the process of buying, selling, and exc"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Will the salty sea air eat away the metal?",
+   "rank": 1,
+   "top passage": "Lorry Body Maintenance in Sri Lankan Conditions. Why Sri Lankan Conditions Are Demanding on a Lorry Body. Three environmental factors make Sri Lanka particularl"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Will the salty sea air eat away the metal?",
+   "rank": 1,
+   "top passage": "Lorry Body Maintenance in Sri Lankan Conditions. Does Sri Lanka's coastal climate affect lorry body corrosion? Yes. Salt-laden air near coastal routes accelerat"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Can you sort out the government papers for my changed lorry?",
+   "rank": 14,
+   "top passage": "When to Refurbish vs Replace a Lorry Body. What if my cargo needs have changed since I bought my current lorry body? In that case, replacement with a body match"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Can you sort out the government papers for my changed lorry?",
+   "rank": 7,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "What keeps my goods dry in the monsoon?",
+   "rank": 1,
+   "top passage": "Canopy Bodies. Why Choose a Canopy Body. Weather protection, keeps cargo dry and shielded from sun and dust during transport; Added security, an enclosed struct"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "What keeps my goods dry in the monsoon?",
+   "rank": 1,
+   "top passage": "Canopy Bodies. Why Choose a Canopy Body. Weather protection, keeps cargo dry and shielded from sun and dust during transport; Added security, an enclosed struct"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Should I fix up my old one or buy another?",
+   "rank": 422,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "everyday words",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Should I fix up my old one or buy another?",
+   "rank": 9,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "What is the capacity of the USE 1109?",
+   "rank": 1,
+   "top passage": "USE 1109: 19 Feet Lorry Body. What is the capacity of the USE 1109? The USE 1109 has a capacity of 1064 cubic feet (approximately 30.13 cubic meters)."
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "What is the capacity of the USE 1109?",
+   "rank": 1,
+   "top passage": "USE 1109: 19 Feet Lorry Body. What is the capacity of the USE 1109? The USE 1109 has a capacity of 1064 cubic feet (approximately 30.13 cubic meters)."
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "How long is the USE 2515?",
+   "rank": 8,
+   "top passage": "USE 2515: 23 Feet Lorry Body. What is the USE 2515 lorry body used for? The USE 2515 suits large-scale bulk transport, industrial goods movement, and long-haul "
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "How long is the USE 2515?",
+   "rank": 3,
+   "top passage": "USE 2515: 23 Feet Lorry Body. Can the USE 2515 be built in different materials? Yes. The USE 2515 size is available across USRI's full product range, including "
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Which Tata chassis suits the USE 1109?",
+   "rank": 1,
+   "top passage": "USE 1109: 19 Feet Lorry Body. What chassis brands suit the USE 1109? The USE 1109 directly matches the Tata LPT 1109 and Mahindra Furio 11/12 by tonnage class, "
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Which Tata chassis suits the USE 1109?",
+   "rank": 1,
+   "top passage": "USE 1109: 19 Feet Lorry Body. What chassis brands suit the USE 1109? The USE 1109 directly matches the Tata LPT 1109 and Mahindra Furio 11/12 by tonnage class, "
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "What is cab-to-axle distance?",
+   "rank": 1,
+   "top passage": "How to Choose the Right Body Size for Your Chassis. What is cab-to-axle distance and why does it matter? It's the distance from the back of the cab to the rear "
+  },
+  {
+   "type": "exact terms",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "What is cab-to-axle distance?",
+   "rank": 1,
+   "top passage": "How to Choose the Right Body Size for Your Chassis. What is cab-to-axle distance and why does it matter? It's the distance from the back of the cab to the rear "
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "And how much can it hold?",
+   "rank": 81,
+   "top passage": "Lorry Bodies for Logistics & Distribution Fleets. What Logistics Fleets Need From a Lorry Body. Logistics and distribution operators in Sri Lanka run vehicles a"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "And how much can it hold?",
+   "rank": 5,
+   "top passage": "USE 205: 7 Feet Lorry Body. What is the capacity of the USE 205? The USE 205 has a capacity of 192½ cubic feet (approximately 5.45 cubic meters)."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "And how much can the USE 709 lorry body hold ?",
+   "rank": 2,
+   "top passage": "USE 709: 16.5 Feet Lorry Body. What is the USE 709 lorry body used for? The USE 709 is a 16½ ft model suited to higher-volume regional distribution, offering mo"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "And how much can the USE 709 lorry body hold ?",
+   "rank": 1,
+   "top passage": "USE 709: 16.5 Feet Lorry Body. What is the capacity of the USE 709? The USE 709 has a capacity of 808½ cubic feet (approximately 22.90 cubic meters)."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "What is the capacity of the USE 709 lorry body?",
+   "rank": 1,
+   "top passage": "USE 709: 16.5 Feet Lorry Body. What is the capacity of the USE 709? The USE 709 has a capacity of 808½ cubic feet (approximately 22.90 cubic meters)."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "What is the capacity of the USE 709 lorry body?",
+   "rank": 1,
+   "top passage": "USE 709: 16.5 Feet Lorry Body. What is the capacity of the USE 709? The USE 709 has a capacity of 808½ cubic feet (approximately 22.90 cubic meters)."
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "What is the biggest one you have made?",
+   "rank": 214,
+   "top passage": "About USRI Lorry Body. Our Vision. To become the biggest supplier of quality truck bodies in Sri Lanka."
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "What is the biggest one you have made?",
+   "rank": 11,
+   "top passage": "USE 2515: 23 Feet Lorry Body. What is the largest lorry body model USRI offers? The USE 2515 is USRI's largest standard model, at 23 ft with a capacity of 1380 "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "What is the biggest fuel bowser you have made ?",
+   "rank": 1,
+   "top passage": "Fuel & Water Bowsers. Does USRI build fuel bowsers? Yes. USRI fabricates fuel bowser bodies, including a completed 13,000L fuel bowser build."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "What is the biggest fuel bowser you have made ?",
+   "rank": 1,
+   "top passage": "Fuel & Water Bowsers. Overview. Bowser body fabrication for fuel and water transport, including large-capacity builds, such as a completed 13,000L fuel bowser."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "What is the biggest fuel bowser you have made?",
+   "rank": 1,
+   "top passage": "Fuel & Water Bowsers. Does USRI build fuel bowsers? Yes. USRI fabricates fuel bowser bodies, including a completed 13,000L fuel bowser build."
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "What is the biggest fuel bowser you have made?",
+   "rank": 1,
+   "top passage": "Fuel & Water Bowsers. Overview. Bowser body fabrication for fuel and water transport, including large-capacity builds, such as a completed 13,000L fuel bowser."
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Is there a warranty on that?",
+   "rank": 4,
+   "top passage": "Advertising Bodies. Is there a warranty on advertising bodies? Yes, USRI provides warranty coverage on qualifying builds, in line with its standard warranty ter"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Is there a warranty on that?",
+   "rank": 1,
+   "top passage": "Frequently Asked Questions. Is there a warranty on repair or refurbishing work? Yes, USRI provides warranty coverage on qualifying repair and refurbishing work,"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "Is there a warranty on old lorry bodies ?",
+   "rank": 5,
+   "top passage": "Lorry Body Services in Sri Lanka. Can USRI refurbish an old lorry body instead of building a new one? Yes. USRI offers refurbishing services to extend the worki"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "Is there a warranty on old lorry bodies ?",
+   "rank": 2,
+   "top passage": "Aluminium Lorry Bodies. Is there a warranty on aluminium lorry bodies? Yes, USRI provides warranty coverage on qualifying builds, in line with its standard warr"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "Is there a warranty on refurbished lorry bodies?",
+   "rank": 1,
+   "top passage": "Lorry Body Refurbishing. Does USRI offer a warranty on refurbished lorry bodies? Yes, USRI provides warranty coverage on qualifying refurbishing work, in line w"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "Is there a warranty on refurbished lorry bodies?",
+   "rank": 1,
+   "top passage": "Lorry Body Refurbishing. Does USRI offer a warranty on refurbished lorry bodies? Yes, USRI provides warranty coverage on qualifying refurbishing work, in line w"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "How is it different from a canopy one?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "How is it different from a canopy one?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "How is a container body different from a canopy one ?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "How is a container body different from a canopy one ?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "How is a container body different from a canopy body?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "How is a container body different from a canopy body?",
+   "rank": 1,
+   "top passage": "Container Bodies. What's the difference between a container body and a canopy body? A container body is a fully enclosed, secure structure suited to freight and"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "How long until you reply?",
+   "rank": 5,
+   "top passage": "Vehicle Registration & Certification Assistance. Intro. A new or modified lorry body isn't road-legal until it's properly certified and registered with the Depa"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "How long until you reply?",
+   "rank": 1,
+   "top passage": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "How long until you reply to my quote request online ?",
+   "rank": 3,
+   "top passage": "Contact USRI Lorry Body. Can I request a quote online? Yes, use the contact form on this page for a general enquiry, or the dedicated quotation request form for"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "How long until you reply to my quote request online ?",
+   "rank": 1,
+   "top passage": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "How long until you reply to a quote request?",
+   "rank": 1,
+   "top passage": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "How long until you reply to a quote request?",
+   "rank": 1,
+   "top passage": "Request a Quote. How long does USRI take to respond to a quote request? USRI responds within 24 hours. Requests submitted on weekends or public holidays are ans"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Does it rust?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Does it rust?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "Does aluminium lorry body rust ?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "Does aluminium lorry body rust ?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "Does an aluminium lorry body rust?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "Does an aluminium lorry body rust?",
+   "rank": 1,
+   "top passage": "Aluminium vs Steel Lorry Bodies: Complete Comparison. Does aluminium rust like steel? No. Aluminium forms a natural protective oxide layer and doesn't rust the "
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Do you serve people far from there?",
+   "rank": 2,
+   "top passage": "Industries We Serve. Which industries does USRI Lorry Body serve in Sri Lanka? USRI serves businesses across food & beverage, automotive & engineering, logistic"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Do you serve people far from there?",
+   "rank": 1,
+   "top passage": "Service Areas. Does USRI serve clients outside Maharagama or Colombo? Yes. USRI serves clients island-wide across Sri Lanka, with a client base spanning multipl"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "Do you serve people far from your workshop ?",
+   "rank": 1,
+   "top passage": "About USRI Lorry Body. Facts & Figures. 52+ Years in business (Established 1974); 11,500+ Projects completed; 100+ Clients served island-wide; Up to 5 Years war"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "Do you serve people far from your workshop ?",
+   "rank": 2,
+   "top passage": "Service Areas. Do I need to visit the workshop in person? Contact USRI directly to discuss your requirements and location, the team can advise on the best way t"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "Do you serve customers far from your workshop?",
+   "rank": 1,
+   "top passage": "About USRI Lorry Body. Facts & Figures. 52+ Years in business (Established 1974); 11,500+ Projects completed; 100+ Clients served island-wide; Up to 5 Years war"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "Do you serve customers far from your workshop?",
+   "rank": 2,
+   "top passage": "Service Areas. Do I need to visit the workshop in person? Contact USRI directly to discuss your requirements and location, the team can advise on the best way t"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "BM25",
+   "query": "Can I swap mine for another one?",
+   "rank": 408,
+   "top passage": "Tinkering & Painting for Lorry and Bus Bodies. Intro. Dents, misaligned panels, and worn paintwork don't just affect appearance, they can point to underlying we"
+  },
+  {
+   "type": "follow-up",
+   "version": "as typed",
+   "engine": "ColBERT",
+   "query": "Can I swap mine for another one?",
+   "rank": 1,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "BM25",
+   "query": "Can I swap mine for another one other than a used lorry ?",
+   "rank": 6,
+   "top passage": "Machining & Lathe Works. Can USRI repair shock absorbers for vehicles other than lorries? Yes. USRI repairs shock absorbers for motorcycles, cars, and vans, in "
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by T5",
+   "engine": "ColBERT",
+   "query": "Can I swap mine for another one other than a used lorry ?",
+   "rank": 1,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "BM25",
+   "query": "Can I exchange my used lorry for another one?",
+   "rank": 1,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  },
+  {
+   "type": "follow-up",
+   "version": "rewritten by hand",
+   "engine": "ColBERT",
+   "query": "Can I exchange my used lorry for another one?",
+   "rank": 1,
+   "top passage": "Buy, Sell & Exchange Lorries. Can I exchange my old lorry when getting a new body built? Yes. Contact USRI to discuss exchange options as part of a new build or"
+  }
+ ]
+}
